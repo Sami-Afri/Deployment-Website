@@ -1,0 +1,76 @@
+*{padding: 0px; margin: 0%; }
+
+/* Navbar Styling */
+.container-1{display: flex; justify-content: space-between; list-style: none;
+background-color: rgb(54, 4, 4); padding: 20px; align-items: center;
+color: white; flex-wrap: wrap;}
+
+
+
+
+/* .item-2{align-self: flex-end; margin-right: 1000px;} */
+
+.nav-links{display: flex; justify-content: space-between; gap: 20px; align-items: center;}
+
+
+
+/* Hovering */
+.item-1{text-decoration: none; color: white; margin-left: 25px;}
+
+a:visited{color: rgb(173, 228, 230);}
+
+.item-1:hover{background-color: aliceblue; padding: 3px; color: black; color: rgb(143, 24, 212);}
+h2{font-family: Arial, Helvetica, sans-serif;}
+
+/* Body Styling */
+.container-2{text-align: center; padding: 10px; flex-wrap: wrap;}
+
+
+/* Product Stylig */
+.product-list{display: flex; justify-content: space-between; list-style: none;}
+
+.product-list li{ height: 400px; width: 260px; box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;}
+
+/* Product 2 List*/
+.product-list2{display: flex; justify-content: space-between; list-style: none;}
+
+.product-list2 li{ height: 430px; width: 260px; box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;}
+
+/* Alignment */
+
+.class1,.marg-2{margin-top: 70px;}
+.marg-1{margin-top: 40px;}
+
+/* Alignment */
+.align-1{margin-top: 40px;}
+
+.align-2{margin-top: 80px;}
+
+.align-3{margin-top: 120px;}
+
+/* Margining */
+.margin-right{margin-right: 40px;}
+
+/* Button Editing */
+.edit-1{padding: 5px; border-radius: 8px; border: none;}
+.edit-1:hover{cursor: pointer; background-color: rgb(130, 130, 243); color: white; padding: 8px; text-align: center;}
+
+
+.align-center{display: flex;justify-content: space-around; flex-wrap: wrap;}
+
+
+
+.trr1{text-align: center;}
+
+.trrr1{text-decoration: none; color:rgb(43, 159, 212);}
+
+.coloring{background-color: rgb(63, 27, 27); margin-top: 90px;padding: 40px;}
+
+.class2{margin-bottom: 60px; color: white;}
+
+
+
+
+.fixed{margin-left: 1250px; }
+
+
